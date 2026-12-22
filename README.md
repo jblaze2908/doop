@@ -33,6 +33,8 @@ activity feed.
 
 ## Quickstart
 
+To use Draft in a native window, see the [desktop app guide](desktop/README.md).
+
 ```bash
 git clone https://github.com/kgoedecke/doop && cd draft
 bun install
